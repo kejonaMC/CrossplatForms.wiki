@@ -1,4 +1,4 @@
-* [Downloads and Requirements](https://github.com/ProjectG-Plugins/CrossplatForms#readme)
+* [Downloads and Requirements](https://github.com/ProjectG-Plugins/CrossplatForms#supported-platforms)
 * Common configuration elements
 * Configurations
   * config.yml
