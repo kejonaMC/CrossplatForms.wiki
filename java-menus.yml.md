@@ -1,1 +1,1 @@
-Configuration file for chest or hopper style inventory menus.
+Configuration file for chest and hopper style inventory menus.
