@@ -25,6 +25,10 @@ command: <literal command, no slash included>
 platform: [Platform](Common-Configuration-Elements#Platform)
 actions:
 &nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+bedrock-actions:
+&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+java-actions:
+&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
 </pre></big>
 
 ## Intercept Pass:
@@ -39,6 +43,10 @@ exact: \<A string that the executed command must equal exactly>
 pattern: <A [Regex](https://regex101.com/) expression that the executed command must match>
 platform: [Platform](Common-Configuration-Elements#Platform)
 actions:
+&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+bedrock-actions:
+&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+java-actions:
 &nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
 </pre></big>
 
