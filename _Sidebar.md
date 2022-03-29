@@ -3,6 +3,6 @@
 * [Common Configuration Elements](Common-Configuration-Elements)
 * Configurations
   * [config.yml](config.yml)
-  * bedrock-forms.yml
-  * java-menus.yml
-  * access-items.yml
+  * [bedrock-forms.yml](bedrock-forms.yml)
+  * [java-menus.yml](java-menus.yml)
+  * [access-items.yml](access-items.yml)
