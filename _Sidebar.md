@@ -1,7 +1,7 @@
 * [Downloads and Requirements](https://github.com/ProjectG-Plugins/CrossplatForms#supported-platforms)
 * [Common Configuration Elements](Common-Configuration-Elements)
 * Configurations
-  * config.yml
+  * [config.yml](config.yml)
   * bedrock-forms.yml
   * java-menus.yml
   * access-items.yml
