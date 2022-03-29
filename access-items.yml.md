@@ -1,0 +1,1 @@
+Configuration file for inventory items that execute [Actions](https://github.com/ProjectG-Plugins/CrossplatForms/wiki/Common-Configuration-Elements#actions) when a player performs some kind of click with it. Limited to Spigot.
