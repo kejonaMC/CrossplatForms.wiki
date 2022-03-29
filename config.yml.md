@@ -35,7 +35,7 @@ java-actions:
 Intercepts commands run by the player, before actual command handling is performed. The command is not cancelled. If a real command on the server doesn't exist with the same syntax, tab completion will not exist.   
 **Required values:**  
 - `method`  
-- Only one of `exact` or `pattern`. Note: placeholders not supported in these values
+- Only one of `exact` or `pattern`. Placeholders not supported.
 
 <big><pre>
 method: intercept_pass
