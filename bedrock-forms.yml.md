@@ -1,0 +1,1 @@
+Configuration file for Bedrock Edition forms.
