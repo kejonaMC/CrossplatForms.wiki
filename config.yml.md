@@ -17,8 +17,8 @@ All command types share a common `method` key in common, defining what type of c
 
 ## Register:
 Registers a command with the server. Tab completion will work.  
-New commands can only be registered during a reload if `unsafe-command-registration` is enabled (may vary from depending on the platform).  
-**Required values:** `method`, `command`
+New commands can only be registered during a reload if `unsafe-command-registration` is enabled (may vary depending on the platform).  
+**Required values:** `method`, `command`  
 <big><pre>
 method: register
 command: <literal command, no slash included>
