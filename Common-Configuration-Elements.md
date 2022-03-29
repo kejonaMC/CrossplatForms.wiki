@@ -39,3 +39,9 @@ transfer_packet:
   port: <numerical port between 1-65535>
 ```
 
+# Platform  
+Possibles values:  
+`bedrock`: Restricts something to only Bedrock Edition players  
+`java`:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Restricts something to only Java Edition players  
+`all`:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No restriction  
+
