@@ -22,7 +22,7 @@ commands:
 ```
 
 ```yml
-# Makes a player open a form or menu, by the given name. Does not perform any permission checks. Placeholders supported.
+# Makes a player open a form or menu. Does not perform any permission checks. Placeholders supported.
 form: <form or menu name>
 ```
 
