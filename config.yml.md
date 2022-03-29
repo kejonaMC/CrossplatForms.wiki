@@ -51,7 +51,7 @@ java-actions:
 </pre></big>
 
 ## Intercept Cancel
-The same as Intercept Pass, but the command is cancelled. The method key is `method: intercept_cancel`
+The same as Intercept Pass, but the command is cancelled. The method value is `method: intercept_cancel`
 
 
 
