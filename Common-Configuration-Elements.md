@@ -1,0 +1,41 @@
+# Actions
+
+Actions perform some sort of action, usually on the player or the server. Different actions don't have anything in common. Actions are typically always defined in a collection, with each action being executed one after the other.
+
+Spigot compatible example
+```yml
+actions:
+  commands:
+    - "tp %player_name% 0 65 0"
+  form: spawn_form
+```
+
+## Actions available on all server types:
+
+```yml
+# Runs each command in a row. The prefix determines who it is run by. Placeholders supported.
+commands:
+  - "player; <Command to execute as player>"
+  - "op; Command to execute as player, temporarily opped. Currently only works on Spigot.>"
+  - "console; <Command to execute as console>"
+  - "<Command to execute as console>"
+```
+
+```yml
+# Makes a player open a form or menu, by the given name. Does not perform any permission checks. Placeholders supported.
+form: <form or menu name>
+```
+
+```yml
+# Transfers a player to the given BungeeCord or Velocity server. 
+# If this is used on Spigot and the server doesn't actually exist, this will fail silently.
+server: <BungeeCord or Velocity server name>
+```
+
+```yml
+# Instructs a Bedrock Edition player to leave the server, and join a different server. Placeholders supported.
+transfer_packet:
+  address: <IP address or domain>
+  port: <numerical port between 1-65535>
+```
+
