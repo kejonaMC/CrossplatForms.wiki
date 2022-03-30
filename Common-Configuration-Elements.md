@@ -2,11 +2,13 @@
 
 Actions perform some sort of action, usually on the player or the server. Different actions don't have anything in common. Actions are typically always defined in a collection, with each action being executed one after the other.
 
-Spigot compatible example
+Spigot compatible example:
 ```yml
 actions:
+  # Teleport the player to some location
   commands:
-    - "tp %player_name% 0 65 0"
+    - tp %player_name% 0 65 0
+  # Then make them open an existing form or menu called "spawn_form"
   form: spawn_form
 ```
 
