@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Downloads and Requirements](https://github.com/ProjectG-Plugins/CrossplatForms#supported-platforms)
-* [Common Configuration Elements](Common-Configuration-Elements)
+* [Shared Configuration Elements](Shared-Configuration-Elements)
 * Configurations
   * [config.yml](config.yml)
   * [Common Interface (form/menu) Elements](Common-Interface-Elements)
