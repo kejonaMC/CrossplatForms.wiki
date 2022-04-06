@@ -20,15 +20,16 @@ Registers a command with the server. Tab completion will work.
 New commands can only be registered during a reload if `unsafe-command-registration` is enabled (may vary depending on the platform).  
 **Required values:** `method`, `command`  
 <big><pre>
-method: register
-command: <literal command, no slash included>
-platform: [Platform](Common-Configuration-Elements#Platform)
-actions:
-&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
-bedrock-actions:
-&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
-java-actions:
-&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+\<command identifier>:
+&nbsp;&nbsp;method: register
+&nbsp;&nbsp;command: <literal command, no slash included>
+&nbsp;&nbsp;platform: [Platform](Common-Configuration-Elements#Platform)
+&nbsp;&nbsp;actions:
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+&nbsp;&nbsp;bedrock-actions:
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+&nbsp;&nbsp;java-actions:
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
 </pre></big>
 
 ## Intercept Pass:
@@ -38,16 +39,17 @@ Intercepts commands run by the player, before actual command handling is perform
 - Only one of `exact` or `pattern`. Placeholders not supported.
 
 <big><pre>
-method: intercept_pass
-exact: \<A string that the executed command must equal exactly>
-pattern: <A [Regex](https://regex101.com/) expression that the executed command must match>
-platform: [Platform](Common-Configuration-Elements#Platform)
-actions:
-&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
-bedrock-actions:
-&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
-java-actions:
-&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+\<command-identifier>:
+&nbsp;&nbsp;method: intercept_pass
+&nbsp;&nbsp;exact: \<A string that the executed command must equal exactly>
+&nbsp;&nbsp;pattern: <A [Regex](https://regex101.com/) expression that the executed command must match>
+&nbsp;&nbsp;platform: [Platform](Common-Configuration-Elements#Platform)
+&nbsp;&nbsp;actions:
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+&nbsp;&nbsp;bedrock-actions:
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+&nbsp;&nbsp;java-actions:
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
 </pre></big>
 
 ## Intercept Cancel
