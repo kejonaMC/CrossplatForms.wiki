@@ -21,9 +21,9 @@ things:
 Lists will typically always have the `...` appended to signify that the list can continue on with any amount of values.  
 Example: Any amount of commands in the [`commands`](https://github.com/ProjectG-Plugins/CrossplatForms/wiki/Shared-Configuration-Elements#actions-available-on-all-server-types) Action.
  
-Maps without the `...` are just typical configuration sections with predefined and fixed keys/values.
-Maps with the `...` mean that they can continue on with any amount of values, unless there is some restriction on the type of the keys.
-Example: Any amount of [Bedrock Forms](https://github.com/ProjectG-Plugins/CrossplatForms/wiki/bedrock-forms.yml) as long as their keys are unique.
+Maps without the `...` are just typical configuration sections with predefined and fixed keys/values.  
+Maps with the `...` mean that they can continue on with any amount of values, unless there is some restriction on the type of the keys.  
+Example: Any amount of [Bedrock Forms](https://github.com/ProjectG-Plugins/CrossplatForms/wiki/bedrock-forms.yml) as long as their keys are unique.  
 Example: Limited keys and values when specifying [permission defaults](https://github.com/ProjectG-Plugins/CrossplatForms/wiki/Common-Interface-Elements) 
 
 
