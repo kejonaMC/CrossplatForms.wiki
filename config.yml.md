@@ -23,13 +23,13 @@ New commands can only be registered during a reload if `unsafe-command-registrat
 \<command identifier>:
 &nbsp;&nbsp;method: register
 &nbsp;&nbsp;command: <literal command, no slash included>
-&nbsp;&nbsp;platform: [Platform](Common-Configuration-Elements#Platform)
+&nbsp;&nbsp;platform: [Platform](common-configuration-elements#platform)
 &nbsp;&nbsp;actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](common-configuration-elements#actions)
 &nbsp;&nbsp;bedrock-actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](common-configuration-elements#actions)
 &nbsp;&nbsp;java-actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](common-configuration-elements#actions)
 </pre></big>
 
 ## Intercept Pass:
@@ -45,11 +45,11 @@ Intercepts commands run by the player, before actual command handling is perform
 &nbsp;&nbsp;pattern: <A [Regex](https://regex101.com/) expression that the executed command must match>
 &nbsp;&nbsp;platform: [Platform](Common-Configuration-Elements#Platform)
 &nbsp;&nbsp;actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](common-configuration-elements#actions)
 &nbsp;&nbsp;bedrock-actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](common-configuration-elements#actions)
 &nbsp;&nbsp;java-actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](Common-Configuration-Elements#Actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](common-configuration-elements#actions)
 </pre></big>
 
 ## Intercept Cancel
