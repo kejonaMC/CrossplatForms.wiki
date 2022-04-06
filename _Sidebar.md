@@ -3,7 +3,7 @@
 * [Shared Configuration Elements](Shared-Configuration-Elements)
 * Configurations
   * [config.yml](config.yml)
-  * [Common Interface (form/menu) Elements](Common-Interface-Elements)
+  * [Common Interface Elements](Common-Interface-Elements)
   * [bedrock-forms.yml](bedrock-forms.yml)
     * [Common Form Elements](Common-Form-Elements)
     * [Modal Form](Modal-Form)
