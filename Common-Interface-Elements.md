@@ -3,7 +3,7 @@ These are configuration elements that are shared among every interface type. Int
 
 <big><pre>
 \<interface identifier>:
-&nbsp;&nbsp;title: \<Displayed title>
+&nbsp;&nbsp;title: \<displayed title>
 &nbsp;&nbsp;permission-defaults:
 &nbsp;&nbsp;&nbsp;&nbsp;[Limit](Limit): [Permission Default](https://github.com/ProjectG-Plugins/CrossplatForms/wiki/Shared-Configuration-Elements#permission-default)
 &nbsp;&nbsp;&nbsp;&nbsp;...
