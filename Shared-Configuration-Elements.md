@@ -21,6 +21,7 @@ commands:
   - "op; Command to execute as player, temporarily opped. Currently only works on Spigot.>"
   - "console; <Command to execute as console>"
   - "<Command to execute as console>"
+  ...
 ```
 
 ```yml
