@@ -43,7 +43,11 @@ transfer_packet:
 
 # Platform  
 Possibles values:  
-`bedrock`: Restricts something to only Bedrock Edition players  
-`java`:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Restricts something to only Java Edition players  
-`all`:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No restriction  
+`bedrock` Restricts something to only Bedrock Edition players  
+`java`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Restricts something to only Java Edition players  
+`all`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No restriction  
+
+# Permission Default  
+The default value that a registered permission will be given.  
+Possible values: `false`, `true`, `op`  
 
