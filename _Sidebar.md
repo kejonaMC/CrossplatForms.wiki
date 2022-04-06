@@ -4,5 +4,9 @@
 * Configurations
   * [config.yml](config.yml)
   * [bedrock-forms.yml](bedrock-forms.yml)
+    * [Modal Forms](Modal-Forms)
+    * [Simple Forms](Simple-Forms)
+    * [Custom Forms](Custom-Forms)
+    * [Images](Images)
   * [java-menus.yml](java-menus.yml)
   * [access-items.yml](access-items.yml)
