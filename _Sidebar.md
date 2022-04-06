@@ -4,6 +4,7 @@
 * Configurations
   * [config.yml](config.yml)
   * [bedrock-forms.yml](bedrock-forms.yml)
+    * [Common Form Elements](Common-Form-Elements)
     * [Modal Forms](Modal-Forms)
     * [Simple Forms](Simple-Forms)
     * [Custom Forms](Custom-Forms)
