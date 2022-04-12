@@ -15,7 +15,7 @@ actions:
 ## Actions available on all server types:
 
 ```yml
-# Runs each command in a row. The prefix determines who it is run by (console if unspecified).
+# Runs each command in a row. The prefix determines who it is run by, console if unspecified.
 # Placeholders supported.
 commands:
   - "player; <Command to execute as player>"
