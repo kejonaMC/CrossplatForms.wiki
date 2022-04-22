@@ -1,10 +1,12 @@
 This page is still a work in progress
 
 ### Modal form example
+The example modal form in this image is created using the config example below.
+
 ![](https://i.imgur.com/DexMtGW.png)
 
 ### Modal form configuration example:
-The example modal form in this image is created using the config example below.
+You can use new lines for the content section
 ```yml
   formname: # This is the internal name of the form, can be anything
     type: modal_form # This is the form type
