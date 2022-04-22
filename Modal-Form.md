@@ -24,3 +24,5 @@ You can use new lines for the content section
         commands:
         - "player; example command ran by player"
 ```
+
+You can define different types of actions. For more information see [Shared Configuration Elements](#Shared Configuration Elements)
