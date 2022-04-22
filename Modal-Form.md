@@ -25,4 +25,4 @@ You can use new lines for the content section
         - "player; example command ran by player"
 ```
 
-You can define different types of actions. For more information see [Shared Configuration Elements](#Shared Configuration Elements)
+You can define different types of actions. For more information see [Shared Configuration Elements](https://github.com/ProjectG-Plugins/CrossplatForms/wiki/Shared-Configuration-Elements)
