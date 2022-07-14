@@ -13,7 +13,7 @@ enable-debug: false
 </pre></big>
 
 # Different command types
-All command types share a common `method` key in common, defining what type of command it is.
+All command types share a common `method` key in common, defining what type of command it is. If a permission is not specified, all players may use the command. 
 
 ## Register:
 Registers a command with the server. Tab completion will work.  
@@ -24,6 +24,7 @@ New commands can only be registered during a reload if `unsafe-command-registrat
 &nbsp;&nbsp;method: register
 &nbsp;&nbsp;command: <literal command, no slash included>
 &nbsp;&nbsp;platform: [Platform](shared-configuration-elements#platform)
+&nbsp;&nbsp;permission: \<permission node>
 &nbsp;&nbsp;actions:
 &nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-elements#actions)
 &nbsp;&nbsp;bedrock-actions:
@@ -44,6 +45,7 @@ Intercepts commands run by the player, before actual command handling is perform
 &nbsp;&nbsp;exact: \<A string that the executed command must equal exactly>
 &nbsp;&nbsp;pattern: <A [Regex](https://regex101.com/) expression that the executed command must match>
 &nbsp;&nbsp;platform: [Platform](shared-configuration-elements#platform)
+&nbsp;&nbsp;permission: \<permission node>
 &nbsp;&nbsp;actions:
 &nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-elements#actions)
 &nbsp;&nbsp;bedrock-actions:
@@ -51,6 +53,7 @@ Intercepts commands run by the player, before actual command handling is perform
 &nbsp;&nbsp;java-actions:
 &nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-elements#actions)
 </pre></big>
+If a player does not have permission for the command, the command will simply not be intercepted. The player will not receive a message.
 
 ## Intercept Cancel
 The same as Intercept Pass, but the command is cancelled. The method value is `method: intercept_cancel`
