@@ -4,6 +4,7 @@
   * Actions
   * Platform
   * Permission Default
+* [Commands and Permissions](Commands-and-Permissions)
 * Configurations
   * [config.yml](config.yml)
   * Forms and Menus
