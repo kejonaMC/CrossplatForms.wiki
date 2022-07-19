@@ -1,8 +1,7 @@
-These are configuration elements that are shared among every interface type. Interfaces refer to both Bedrock Edition forms and Java Edition inventory menus.  
-
+These are configuration elements that are used by both forms and menus.
 
 <big><pre>
-\<interface identifier>:
+\<form or menu name>:
 &nbsp;&nbsp;title: \<displayed title>
 &nbsp;
 &nbsp;&nbsp;# Default permissions to assign every limit. 
@@ -11,7 +10,7 @@ These are configuration elements that are shared among every interface type. Int
 &nbsp;&nbsp;&nbsp;&nbsp;[Limit](Limit): [Permission Default](https://github.com/ProjectG-Plugins/CrossplatForms/wiki/Shared-Configuration-Elements#permission-default)
 &nbsp;&nbsp;&nbsp;&nbsp;...
 </pre></big>
-See `global-permission-defaults` in [bedrock-forms.yml](bedrock-forms.yml) and [java-menus.yml](java-menus.yml)
+Also see `global-permission-defaults` in [bedrock-forms.yml](bedrock-forms.yml) and [java-menus.yml](java-menus.yml)
 
 # Limit
 A limit is something that restricts or allows the usage of a form or menu (interface). Possible values:  
