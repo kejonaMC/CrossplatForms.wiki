@@ -31,7 +31,8 @@ Maps with `...` mean they can continue on with any amount of values, unless ther
 All server types:
 - [config.yml](config.yml)
 - [bedrock-forms.yml](bedrock-forms.yml) (WIP)
+- [java-menus.yml](java-menus.yml) (WIP)
 
 Exclusive to Spigot:
 - [access-items.yml](access-items.yml) (WIP)
-- [java-menus.yml](java-menus.yml) (Future addition to BungeeCord and Velocity) (WIP)
+
