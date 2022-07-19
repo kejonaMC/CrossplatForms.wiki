@@ -28,20 +28,29 @@ The following information was created with the Spigot root command and permissio
 |forms version|crossplatforms.command.version|See version information|
 |forms reload|crossplatforms.command.reload|Reload the configuration|
 
-## Forms
+## Forms and Menus
+`<identifier>` is the identifier of the form or menu.  
+  
+On Spigot servers and BungeeCord/Velocity servers with LuckPerms installed, these permissions will be automatically set from `permission-defaults` of the form/menu.  
+See [[Common Form and Menu Elements|Common-Elements#limit]] for more information.
+
+**Forms:**
 |Permission|Description|
 |---|---|
-|crossplatforms.command.base|Access to the root command|
+|crossplatforms.form.\<identifier>.use|The minimum requirement to use this form|
+|crossplatforms.form.\<identifier>.command|Ability open or send this form use the open or send command|
 
-
-## Menus
+**Menus:**
 |Permission|Description|
 |---|---|
-|crossplatforms.command.base|Access to the root command|
+|crossplatforms.menu.\<identifier>.use|The minimum requirement to use this menu|
+|crossplatforms.menu.\<identifier>.command|Ability open or send this menu use the open or send command|
 
 
-## Access Items
-\<identifier> is the identifier of the access item.
+## Access Items (Spigot only)
+`<identifier>` is the identifier of the access item.  
+  
+These permissions will be automatically set from `permission-defaults` in the access item and `global-permission-defaults` in `access-items.yml`
 
 |Permission|Description|
 |---|---|
