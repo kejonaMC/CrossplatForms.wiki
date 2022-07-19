@@ -6,12 +6,14 @@
   * Permission Default
 * Configurations
   * [config.yml](config.yml)
-  * [Common Interface Elements](Common-Interface-Elements)
-  * [bedrock-forms.yml](bedrock-forms.yml)
-    * [Common Form Elements](Common-Form-Elements)
-    * [Modal Form](Modal-Form)
-    * [Simple Form](Simple-Form)
-    * [Custom Form](Custom-Form)
-    * [Images](Images)
-  * [java-menus.yml](java-menus.yml)
-  * [access-items.yml](access-items.yml)
+  * Interface Configurations (forms and menus)
+    * [Common Interface Elements](Common-Interface-Elements)
+    * [bedrock-forms.yml](bedrock-forms.yml)
+      * [Common Form Elements](Common-Form-Elements)
+      * [Modal Form](Modal-Form)
+      * [Simple Form](Simple-Form)
+      * [Custom Form](Custom-Form)
+      * [Images](Images)
+    * [java-menus.yml](java-menus.yml)
+  * Spigot only configs
+    * [access-items.yml](access-items.yml)
