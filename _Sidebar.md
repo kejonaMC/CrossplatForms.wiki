@@ -6,8 +6,8 @@
   * Permission Default
 * Configurations
   * [config.yml](config.yml)
-  * Interface Configurations (forms and menus)
-    * [Common Interface Elements](Common-Interface-Elements)
+  * Forms and Menus
+    * [Common Elements](Common-Elements)
     * [bedrock-forms.yml](bedrock-forms.yml)
       * [Common Form Elements](Common-Form-Elements)
       * [Modal Form](Modal-Form)
