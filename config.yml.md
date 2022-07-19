@@ -4,6 +4,9 @@ The main configuration file. Possible values:
 commands:
 &nbsp;&nbsp;[Commands](#different-command-types)
 &nbsp;
+\# Sets the root command
+root-command: \<platform dependent>
+&nbsp;
 \# Allows new commands to be registered with the REGISTER method after server startup, during a config reload.
 \# Even with this disabled, the platform, permission, and actions of existing commands can still be updated.
 unsafe-command-registration: false
