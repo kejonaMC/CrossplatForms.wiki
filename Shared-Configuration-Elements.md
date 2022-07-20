@@ -12,8 +12,9 @@ actions:
   form: spawn_form
 ```
 
-## Actions available on all server types:
+Actions available on all server types:
 
+## Commands:
 ```yml
 # Runs each command in a row. The prefix determines who it is run by, console if unspecified.
 # Placeholders supported.
@@ -25,17 +26,43 @@ commands:
   ...
 ```
 
+## Message
+Sends messages to the player. `LEGACY` format uses the `character` to parse [legacy formatting codes](https://minecraft.fandom.com/wiki/Formatting_codes), and also supports hex colours.  
+`JSON` uses the [JSON text format for Java Edition](https://minecraft.fandom.com/wiki/Raw_JSON_text_format).  
+  
+Default values:
+ - `format`: `LEGACY`
+ - `character`: `§`
+```yml
+message:
+  format: <LEGACY or JSON>
+  character: '§'
+  message: <A single message to send>
+  messages:
+    - <A message to send>
+    - <Another message>
+    ...
+```
+e.g:
+```yml
+message:
+  message: "§5Your balance is now:§2 %player_balance%"
+```
+
+## Form
 ```yml
 # Makes a player open a form or menu. Does not perform any permission checks. Placeholders supported.
 form: <form or menu name>
 ```
 
+## Server
 ```yml
 # Transfers a player to the given BungeeCord or Velocity server. 
 # If this is used on Spigot and the server doesn't actually exist, this will fail silently.
 server: <BungeeCord or Velocity server name>
 ```
 
+## Transfer packet
 ```yml
 # Instructs a Bedrock Edition player to leave the server, and join a different server. Placeholders supported.
 transfer_packet:
