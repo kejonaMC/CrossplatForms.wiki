@@ -8,7 +8,7 @@
 * Configurations
   * [config.yml](config.yml)
   * Forms and Menus
-    * [Shared Interface Configs](Shared-Interface-Configs)
+    * [Common Config Members](Common-Config-Members)
     * [Conditional Elements](Conditional-Elements)
     * [bedrock-forms.yml](bedrock-forms.yml)
       * [Common Form Elements](Common-Form-Elements)
