@@ -32,7 +32,7 @@ The following information was created with the Spigot root command and permissio
 `<identifier>` is the identifier of the form or menu.  
   
 On Spigot servers and BungeeCord/Velocity servers with LuckPerms installed, these permissions will be automatically set from `permission-defaults` of the form/menu.  
-See [[Common Form and Menu Elements|Common-Elements#limit]] for more information.
+See [[Common Interface Elements|Common-Interface-Elements#limit]] for more information.
 
 **Forms:**
 |Permission|Description|
