@@ -26,14 +26,14 @@ New commands can only be registered during a reload if `unsafe-command-registrat
 \<command identifier>:
 &nbsp;&nbsp;method: register
 &nbsp;&nbsp;command: <literal command, no slash included>
-&nbsp;&nbsp;platform: [Platform](shared-configuration-elements#platform)
+&nbsp;&nbsp;platform: [Platform](shared-configuration-members#platform)
 &nbsp;&nbsp;permission: \<permission node>
 &nbsp;&nbsp;actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-elements#actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-members#actions)
 &nbsp;&nbsp;bedrock-actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-elements#actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-members#actions)
 &nbsp;&nbsp;java-actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-elements#actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-members#actions)
 </pre></big>
 
 ## Intercept Pass:
@@ -47,14 +47,14 @@ Intercepts commands run by the player, before actual command handling is perform
 &nbsp;&nbsp;method: intercept_pass
 &nbsp;&nbsp;exact: \<A string that the executed command must equal exactly>
 &nbsp;&nbsp;pattern: <A [Regex](https://regex101.com/) expression that the executed command must match>
-&nbsp;&nbsp;platform: [Platform](shared-configuration-elements#platform)
+&nbsp;&nbsp;platform: [Platform](shared-configuration-members#platform)
 &nbsp;&nbsp;permission: \<permission node>
 &nbsp;&nbsp;actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-elements#actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-members#actions)
 &nbsp;&nbsp;bedrock-actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-elements#actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-members#actions)
 &nbsp;&nbsp;java-actions:
-&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-elements#actions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-members#actions)
 </pre></big>
 If a player does not have permission for the command, the command will simply not be intercepted. The player will not receive a message.
 
