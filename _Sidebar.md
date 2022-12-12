@@ -2,9 +2,9 @@
 * [Downloads and Requirements](https://github.com/ProjectG-Plugins/CrossplatForms#supported-platforms)
 * [Commands and Permissions](Commands-and-Permissions)
 * [Shared Configuration Members](Shared-Configuration-Members)
-  * [Actions](https://github.com/kejonaMC/CrossplatForms/wiki/Shared-Configuration-Members#actions)
-  * [Platform](https://github.com/kejonaMC/CrossplatForms/wiki/Shared-Configuration-Members#platform)
-  * [Permission Default](https://github.com/kejonaMC/CrossplatForms/wiki/Shared-Configuration-Members#permission-default)
+  * [Actions](Shared-Configuration-Members#actions)
+  * [Platform](Shared-Configuration-Members#platform)
+  * [Permission Default](Shared-Configuration-Members#permission-default)
 * Configurations
   * [config.yml](config.yml)
   * Forms and Menus
