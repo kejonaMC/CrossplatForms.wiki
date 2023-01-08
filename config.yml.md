@@ -36,8 +36,7 @@ New commands can only be registered during a reload if `unsafe-command-registrat
 &nbsp;&nbsp;&nbsp;&nbsp;[Actions](shared-configuration-members#actions)
 </pre></big>
 
-If `permission` is not defined, then it will be `crossplatforms.shortcut.<command identifier>`.  
-If using BungeeCord or Velocity, the permission prefix will be different. See [Commands and Permissions](Commands-and-Permissions) for more info.
+If `permission` is not defined, then it will be `crossplatforms.shortcut.<command identifier>`. On BungeeCord or Velocity, the permission prefix will be different. See [Commands and Permissions](Commands-and-Permissions) for more info.
 
 ## Intercept Pass:
 Intercepts commands run by the player, before actual command handling is performed. The command is not cancelled. If a real command on the server doesn't exist with the same syntax, tab completion will not exist.   
