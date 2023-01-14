@@ -9,7 +9,7 @@ Default root commands:
 Permissions prefixes:
 - Spigot: `crossplatforms`
 - Velocity: `crossplatformsvelocity`
-- BungeeCord: `crossplatformsbungeecord`
+- BungeeCord: `crossplatformsbungee`
 
 The following information was created with the Spigot root command and permission prefix, but can be easily adapted for other platforms:
 
